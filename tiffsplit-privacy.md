@@ -1,0 +1,9 @@
+# TiffSift Privacy Policy
+
+Effective November 30, 2026.
+
+TiffSift reads the TIFF files you open or drop into the app, such as faxes and scanned documents, which may contain personal information. Pages are decoded and shown only on your device. The app writes files only when you choose an action (save a merged TIFF, split into files, save as PDF or save a page as PNG/JPEG) and a destination. It never overwrites an existing file and opens your originals read-only. Exported files do not copy the source document metadata.
+
+TiffSift does not upload documents, does not collect their contents and needs no account. It has no analytics or ads. Local settings such as appearance and language stay on the device. Purchases and their licensing are handled by Microsoft Store under Microsoft's privacy terms.
+
+Questions can be sent to thuybinhanhminh@gmail.com.
