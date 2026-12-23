@@ -1,6 +1,6 @@
 # SchedParcel — Privacy Policy
 
-_Last updated: November 30, 2026_
+_Last updated: December 23, 2026_
 
 SchedParcel is a Windows app that turns an Excel or CSV schedule into an iCalendar (.ics) file.
 
@@ -10,7 +10,7 @@ SchedParcel is a Windows app that turns an Excel or CSV schedule into an iCalend
 
 **Microsoft Store.** Reading, previewing and saving work offline. Microsoft Store handles the optional Pro purchase and the license check under its privacy statement. [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement)
 
-**Settings.** The app keeps interface preferences in your Windows account.
+**Settings.** The app keeps its preferences on your PC, in your Windows account: language, theme, time zone, date order, reminder time and, when you change a column box, the column names of that table and what each one means. It never keeps the rows of your schedule. The preferences are not sent anywhere and are removed when you uninstall the app.
 
 **Children.** The developer does not knowingly receive personal information from anyone, including children.
 
