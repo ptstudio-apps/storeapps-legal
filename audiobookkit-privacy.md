@@ -1,6 +1,6 @@
 # Tomebind — Privacy Policy
 
-_Last updated: November 25, 2026_
+_Last updated: December 30, 2026_
 
 Tomebind ("the app") is a Windows app that joins audio files (for example a folder of MP3 files) into one M4B audiobook with chapters, cover art and book details, and splits long audiobooks into chapters or chapter files.
 
@@ -10,7 +10,7 @@ Tomebind ("the app") is a Windows app that joins audio files (for example a fold
 
 **Network:** the app does not need or use an internet connection. Audio is decoded and encoded with the codecs built into Windows, on your PC. Purchases of the optional "Pro" upgrade are handled entirely by the Microsoft Store under Microsoft's privacy statement (https://privacy.microsoft.com/privacystatement); we never see your payment details.
 
-**Local data:** the app stores its settings (quality, mono or stereo, chapter naming, pause and chapter-length choices, output type, and the number of free saves used today) and a small diagnostic log in your Windows user profile (AppData). Uninstalling the app removes them. The log never contains file names, folder paths or file contents.
+**Local data:** the app stores its settings (quality, mono or stereo, chapter naming, pause and chapter-length choices, output type, and the number of free saves used today) and a small diagnostic log in your Windows user profile (AppData). So that saving the same book again on the same day does not use another free save, it also keeps short one-way codes (hashes made from each file's location and size) of the books saved that day. The names and locations themselves are not stored, and the codes are replaced the next time you save on another day. Uninstalling the app removes all of this. The log never contains file names, folder paths or file contents.
 
 **Children:** the app does not knowingly collect information from anyone, including children.
 
