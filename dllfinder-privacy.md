@@ -1,12 +1,12 @@
 # Runclue — Privacy Policy
 
-_Last updated: November 25, 2026_
+_Last updated: December 30, 2026_
 
 Runclue ("the app") is a Windows app that shows which DLL files a program or game is missing, explains which runtime package each one comes from, and opens the official download page of that package.
 
 **What we collect:** nothing. The app does not collect, transmit or sell personal information. It has no account system, no analytics and no advertising.
 
-**Your files:** the app reads only the programs, DLLs and shortcuts you open, drop on its window or paste, and (with a Pro folder scan) the programs and DLLs inside the folder you choose. It reads them as plain files to list the DLLs they need: it never runs, loads, changes, copies or uploads them. To find those DLLs the way Windows does, it also reads (without changing) files in the Windows folders and in the folders listed in your PATH, a program's ".runtimeconfig.json" and ".config" files next to it, and two read-only Windows settings: the list of "known DLLs" and whether .NET Framework 3.5 is turned on. Reports are written only where you choose to save them, and never overwrite an existing file.
+**Your files:** the app reads only the programs, DLLs and shortcuts you open, drop on its window or paste, and the programs and DLLs inside a folder you choose. When you check a program, it also looks at the names of the programs and DLLs in that program's own folder and sub-folders, to find the DLLs that belong to it and to tell you how many were not checked. It reads all of these as plain files: it never runs, loads, changes, copies or uploads them. To find those DLLs the way Windows does, it also reads (without changing) files in the Windows folders and in the folders listed in your PATH, a program's ".runtimeconfig.json" and ".config" files next to it, and three Windows settings it never changes: the list of "known DLLs", the PATH folder list, and whether .NET Framework 3.5 is turned on. Reports are written only where you choose to save them, never overwrite an existing file, and leave your Windows user name out of the paths they list.
 
 **Clipboard:** the app reads the clipboard only when you press Ctrl+V in its window (to open a copied file or explain a copied error message), and writes to it only when you click "Copy summary". It does not watch the clipboard.
 
