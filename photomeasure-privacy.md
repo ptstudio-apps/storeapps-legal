@@ -1,6 +1,6 @@
 # Inchly — Privacy Policy
 
-_Last updated: November 25, 2026_
+_Last updated: December 30, 2026_
 
 Inchly ("the app") is a Windows app that lets you draw measurement arrows on a photo, set the scale from an object of known size, and save the photo with the sizes written on it.
 
@@ -10,7 +10,7 @@ Inchly ("the app") is a Windows app that lets you draw measurement arrows on a p
 
 **Network:** the app does not need an internet connection to work and does not connect to the internet. Purchases of the optional "Pro" upgrade are handled entirely by the Microsoft Store under Microsoft's privacy statement (https://privacy.microsoft.com/privacystatement); we never see your payment details.
 
-**Local data:** the app stores its settings (unit, label size, last reference object) and a small diagnostic log in your Windows user profile (AppData). Uninstalling the app removes them. The log never contains file names, folder paths, photo contents or measurements.
+**Local data:** the app stores its settings (unit, label size, last reference object), the names and locations of the last 6 Inchly projects you opened or saved, so that you can reopen them from the first screen, and a small diagnostic log in your Windows user profile (AppData). You can empty the list of recent projects at any time with "Clear list". Uninstalling the app removes them. The log never contains file names, folder paths, photo contents or measurements.
 
 **Children:** the app does not knowingly collect information from anyone, including children.
 
