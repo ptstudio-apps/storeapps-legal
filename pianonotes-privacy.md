@@ -1,6 +1,6 @@
 # Melorain — Privacy Policy
 
-_Last updated: December 2, 2026_
+_Last updated: December 30, 2026_
 
 Melorain ("the app") is a Windows app that shows MIDI songs as falling notes on a piano keyboard, plays them with a built-in piano sound and helps you practice them.
 
@@ -14,7 +14,7 @@ Melorain ("the app") is a Windows app that shows MIDI songs as falling notes on 
 
 **Network:** the app does not need an internet connection and does not connect to the internet. Purchases of the optional "Pro" upgrade are handled entirely by the Microsoft Store under Microsoft's privacy statement (https://privacy.microsoft.com/privacystatement); we never see your payment details.
 
-**Local data:** the app stores in your Windows user profile (AppData) its settings (speed, practice mode, hand, MIDI keyboard name, sound and display options), the list of up to 8 MIDI files you opened recently (their file paths, so you can reopen them; shown only to you), and a small diagnostic log. The log never contains file names, folder paths or song content. Uninstalling the app removes all of this data.
+**Local data:** the app stores in your Windows user profile (AppData) its settings (speed, practice mode, hand, MIDI keyboard name, sound and display options), the list of up to 8 MIDI files you opened recently (their file paths, so you can reopen them; shown only to you), a practice memory for up to 1,000 songs (file path, best score, the place where you stopped and the instrument parts you chose, so you can carry on next time; shown only to you), and a small diagnostic log. The log never contains file names, folder paths or song content. Uninstalling the app removes all of this data.
 
 **Children:** the app does not knowingly collect information from anyone, including children.
 
